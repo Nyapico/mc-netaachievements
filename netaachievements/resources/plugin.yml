@@ -1,0 +1,16 @@
+name: NetaAchievements
+version: 1.0.0
+api-version: '1.21'
+main: com.syatiku.netaachievements.NetaAchievementsPlugin
+description: サーバー内のくだらないネタ実績を記録・放送するプラグイン
+author: Nyapico_
+
+commands:
+  neta:
+    description: ネタ実績
+    usage: /neta [list] または /neta admin <list|grant|revoke> ...
+
+permissions:
+  neta.admin:
+    description: /neta admin 系コマンドを使用できる
+    default: op

@@ -1,0 +1,67 @@
+# NetaAchievements 設定ファイル
+
+# 達成放送のフォーマット（MiniMessage形式）
+# {player} = 達成者名 / {name} = 実績名
+broadcast-format: "<gold>[実績達成]</gold> <yellow>{player}</yellow> が <aqua>「{name}」</aqua> を達成しました！"
+
+achievements:
+  first_lava_bath:
+    enabled: true
+    name: "最初に溶岩に入浴して死んだ人"
+  fall_death_100:
+    enabled: true
+    name: "記念すべきサーバー通算100回目の落下死をした人"
+  first_fall_death:
+    enabled: true
+    name: "最初に落下死した人"
+  first_drown:
+    enabled: true
+    name: "最初に溺れ死んだ人"
+  first_starve:
+    enabled: true
+    name: "最初に飢え死にした人"
+  first_cactus:
+    enabled: true
+    name: "最初にサボテンに刺さって死んだ人"
+  first_own_tnt:
+    enabled: true
+    name: "最初に自分で着火したTNTで爆死した人"
+  first_creeper:
+    enabled: true
+    name: "最初にクリーパーに爆殺された人"
+  first_zombie:
+    enabled: true
+    name: "最初にゾンビに殴り殺された人"
+  first_enderman:
+    enabled: true
+    name: "最初にエンダーマンと目を合わせて死んだ人"
+  first_bed_boom:
+    enabled: true
+    name: "最初にネザーでベッド爆発に巻き込まれて死んだ人"
+  first_anvil:
+    enabled: true
+    name: "最初に金床に潰されて死んだ人"
+  first_lightning:
+    enabled: true
+    name: "最初に雷に打たれた人"
+  first_elytra_crash:
+    enabled: true
+    name: "最初にエリトラで壁に激突死した人"
+  first_kill_own_pet:
+    enabled: true
+    name: "最初に自分のペットを手にかけた人"
+  first_villager_punch:
+    enabled: true
+    name: "最初に村人を殴った人"
+  death_100:
+    enabled: true
+    name: "記念すべきサーバー通算100回目の死亡をした人"
+  first_midnight_login:
+    enabled: true
+    name: "最初にリアル深夜3時台にログインした人"
+  first_boat_land:
+    enabled: true
+    name: "最初にボートで陸をガリガリ走った人"
+  first_void:
+    enabled: true
+    name: "最初に奈落に落ちた人"
